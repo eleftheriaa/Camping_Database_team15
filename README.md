@@ -1,18 +1,47 @@
-# Camping_Database_team15
-Application for Organized Camping
+# Camping Management Database
 
-Η κύρια χρήση της βάσης δεδομένων είναι η καταχώριση των στοιχείων των κατασκηνωτών με σκοπό την διαχείριση των κρατήσεων και των πληρωμών. 
+A desktop application for managing an organized campsite, supporting camper registration, reservation management, payment tracking, and campsite usage statistics.
 
-Για την υλοποίηση της εφαρμογής χρησιμοποιήσαμε Python και συγκεκριμένα για την γραφική διεπαφή την βιβλιοθήκη Tkinter.
+## Overview
 
-Στο αρχείο connection.py βρίσκονται τα queries που χρησιμοποιούνται για τα στατιστικά δεδομένα του camping. 
+The application provides a system for managing the main operations of a campsite. It allows receptionists to register campers, handle bookings and payments, and access statistical information about campsite usage.
 
-Οδηγίες Εγκατάστασης:
+## Technologies
 
-  Κατεβάστε τις βιβλιοθήκες tkinter, tkcalendar, datetime με pip install και είναι απαραίτητο να είναι εγκατεστημένο το εργαλείο DB Browser for SQLite.
-  
-  Δημιουργήστε νέο φάκελο που να περιέχει τα αρχεία που θα κατεβάσετε και τρέξτε το camping.py. Για είσοδο ως receptionist ο κωδικός που χρειάζεται είναι 01234.
-  
+- **Python** – Application development.
+- **Tkinter** – Graphical user interface (GUI).
+- **SQLite** – Relational database for storing and managing campsite data.
+- **SQL** – Queries for CRUD operations and statistical analysis.
+- **tkcalendar** – Date selection in the graphical interface.
+
+## Database
+
+The database is designed using a relational schema implemented in SQLite. SQL queries are used to manage camper records, reservations, and payments, as well as retrieve statistical data about campsite operations.
+
+The `connection.py` file contains the database connection logic and SQL queries used by the application, including those for generating statistics.
+
+## Installation & Setup
+
+1. Clone or download this repository.
+2. Install the required dependency:
+
+   ```bash
+   pip install tkcalendar
+   ```
+
+3. (Optional) Install [DB Browser for SQLite](https://sqlitebrowser.org/) to inspect and manage the database.
+4. Run the application:
+
+   ```bash
+   python camping.py
+   ```
+
+## Login
+
+To access the application as a receptionist, use the following login code:
+
+- **Receptionist code:** `01234`
+
 ![image](https://github.com/user-attachments/assets/69a264c8-8635-4eb0-8511-a1e1e2cf2c8e)
 
 
