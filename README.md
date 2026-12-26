@@ -10,13 +10,13 @@ The database was designed following a structured database development process, s
 
 The initial design was represented using an Entity-Relationship Diagram (ERD), identifying the main entities, their attributes, and the relationships between them.
 
-![Entity-Relationship Diagram](docs/erd.png)
+![Entity-Relationship Diagram](docs/ERD.png)
 
 ### Relational Schema
 
 The ERD was then translated into a relational schema, defining the database tables, primary keys, foreign keys, and relationships between tables.
 
-![Relational Database Schema](docs/schema.png)
+![Relational Database Schema](docs/SCHEMA.jpeg)
 
 ## 2. Database Implementation
 
