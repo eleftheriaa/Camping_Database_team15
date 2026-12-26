@@ -67,4 +67,5 @@ The application supports:
 
 To access the application as a receptionist, use the demonstration login code:
 
-- **Receptionist code:** `01234`
+- **Short Demo** 
+![Entity-Relationship Diagram](docs/demo.gif)
